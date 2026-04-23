@@ -1,3 +1,51 @@
+.app {
+  min-height: 100vh;
+  background-color: #0f0f0f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  color: #e0e0e0;
+}
+
+.main-title {
+  margin-bottom: 50px;
+}
+
+.lottery-card {
+  text-align: center;
+  padding: 20px;
+  background: #1e1e1e;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.btn-generate {
+  background-color: #00ddbd;
+  color: #000;
+  border: none;
+  padding: 10px 24px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.btn-generate:hover {
+  background-color: #00ddbd;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 209, 178, 0.4);
+}
+
+.circles-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
 .circle {
   width: 100px;
   height: 100px;
