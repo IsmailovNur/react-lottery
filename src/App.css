@@ -1,0 +1,14 @@
+.circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: #1a1a1a;
+  border: 2px solid #00ddbd;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 35px;
+  box-shadow: 0 0 10px rgba(0, 209, 178, 0.3);
+}
